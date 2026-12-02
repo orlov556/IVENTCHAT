@@ -1,0 +1,10 @@
+meta:
+  name: artem-chat-bot
+  description: Telegram chat bot
+  environment: python
+  toolchain:
+    python: 3.11
+container:
+  start: python main.py
+  volumes:
+    - mount: /data
